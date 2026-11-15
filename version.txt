@@ -30,7 +30,7 @@ VSVersionInfo(
       StringTable(
         u'040904B0',
         [StringStruct(u'NDICSONLabs', u'NDICSON Technologies and Services'),
-        StringStruct(u'FileDescription', u'Remote PostgreSQL Backup GUI: \n\tRemote PostgreSQL Backup & Restore Manager'),
+        StringStruct(u'FileDescription', u'Remote PostgreSQL Backup GUI: \nRemote PostgreSQL Backup & Restore Manager'),
         StringStruct(u'FileVersion', u'2.0.0.0'),
         StringStruct(u'InternalName', u'remote_pg_backup_utility'),
         StringStruct(u'LegalCopyright', u'Copyright © 2026 NDICSON Technologies and Services'),
