@@ -1,0 +1,1 @@
+"""Data layer: SQLite repository for profiles, backups, activity and settings."""

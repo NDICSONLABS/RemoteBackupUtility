@@ -1,0 +1,1 @@
+"""Core layer: credential security and the Paramiko SSH/SFTP engine."""
